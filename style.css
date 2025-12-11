@@ -1,0 +1,40 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.card-title {
+    color: #5a6268;
+}
+
+.btn-info {
+    background-color: #7daebc;
+    border-color: #7daebc;
+}
+
+.btn-info:hover {
+    background-color: #6a96a3;
+    border-color: #6a96a3;
+}
+
+.table thead th {
+    background-color: #7daebc;
+    color: white;
+    border: none;
+}
+
+.btn-warning {
+    color: white;
+    background-color: #f0ad4e;
+    border-color: #f0ad4e;
+}
+
+.btn-danger {
+    background-color: #d9534f;
+    border-color: #d9534f;
+}
